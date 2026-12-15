@@ -21,8 +21,8 @@
       "com.droiddeck.launcher": {
         "name": "MsDroid-0.8.0.apk",
         "url": "https://github.com/xiaosiwen0213/MsDroid/releases/download/v0.8.0/MsDroid-0.8.0.apk",
-        "size": 105515430,
-        "sha256": "512994fccd045e5ab82da727a98a549e0e0a7d3f43b63d45adfeca7b5effa3ec",
+        "size": 105512214,
+        "sha256": "fed1f21776daf7059a0422dd6973a64d3e580cd5a6b60ca1fd30bbca026a18f4",
         "packageName": "com.droiddeck.launcher",
         "versionCode": 21,
         "signerSha256": "e5fe09da9e4fe2b90bcae05e3ecca58bcfa1b52ebad025dc3fb3e27450f70c95"
